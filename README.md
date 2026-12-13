@@ -191,7 +191,7 @@ Contato direto para propostas e oportunidades.
 
 ## GitHub Stats
 
-<sub>UM PANORAMA DA MINHA ATIVIDADE E DOS REPOSITÓRIOS PÚBLICOS</sub>
+
 
 <br><br>
 
@@ -232,11 +232,15 @@ Contato direto para propostas e oportunidades.
 
 <br><br>
 
+<div align="center">
+
 <sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
 
 <br>
 
 <sub>ＥＬＯＩＳＥ　Ａ．　ＢＯＲＧＥＳ　　２０２６</sub>
+
+</div>
 
 <br>
 
