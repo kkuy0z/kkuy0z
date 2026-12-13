@@ -75,7 +75,6 @@ Tecnologias organizadas por camada de desenvolvimento. Os itens representam ferr
 <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FFFFFF" alt="CSS3">
 <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FFFFFF" alt="JavaScript">
 <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=FFFFFF" alt="React">
-<img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS">
 </td>
 <td valign="top">Interfaces web, componentes, responsividade, comportamento no navegador e experiência de uso.</td>
 </tr>
