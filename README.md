@@ -82,7 +82,8 @@ Tecnologias organizadas por camada de desenvolvimento. Os itens representam ferr
 <td valign="top"><code>02 / BACK-END</code></td>
 <td valign="top">
 <img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js">
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express"> src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python">
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=FFFFFF" alt="Express"> <img
+src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Python">
 <img src="https://img.shields.io/badge/REST_APIs-000000?style=for-the-badge&logo=fastapi&logoColor=FFFFFF" alt="REST APIs">
 <img src="https://img.shields.io/badge/WebSockets-000000?style=for-the-badge" alt="WebSockets">
 </td>
