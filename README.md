@@ -8,10 +8,14 @@
 
 <br><br>
 
+<div align="center">
+
 <a href="https://www.linkedin.com/in/eloise-arruda-borges"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn"></a>
 <a href="https://github.com/kkuy0z"><img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub"></a>
 <a href="https://github.com/kkuy0z/portfolio"><img src="https://img.shields.io/badge/PORTFÓLIO-111111?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfólio"></a>
 <a href="mailto:eloisearrudaborges@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-111111?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="E-mail"></a>
+
+</div>
 
 <br><br>
 
