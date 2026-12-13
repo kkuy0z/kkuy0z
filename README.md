@@ -137,7 +137,7 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 **Front-end**
 
 <img src="https://img.shields.io/badge/HTML5-171717?style=for-the-badge&logo=html5&logoColor=ffffff" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-171717-171717?style=for-the-badge&logo=css3&logoColor=ffffff" alt="CSS3">
+<img src="https://img.shields.io/badge/CSS3?style=for-the-badge&color=171717&labelColor=171717&logo=css3&logoColor=ffffff" alt="CSS3">
 <img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=ffffff" alt="JavaScript">
 <img src="https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=ffffff" alt="React">
 <img src="https://img.shields.io/badge/Tailwind_CSS-171717?style=for-the-badge&logo=tailwindcss&logoColor=ffffff" alt="Tailwind CSS">
@@ -157,7 +157,7 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 **Dados e mensageria**
 
 <img src="https://img.shields.io/badge/MySQL-171717?style=for-the-badge&logo=mysql&logoColor=ffffff" alt="MySQL">
-<img src="https://img.shields.io/badge/SQL-171717-171717?style=for-the-badge" alt="SQL">
+<img src="https://img.shields.io/badge/SQL?style=for-the-badge&color=171717&labelColor=171717" alt="SQL">
 <img src="https://img.shields.io/badge/JSON-171717?style=for-the-badge&logo=json&logoColor=ffffff" alt="JSON">
 <img src="https://img.shields.io/badge/RabbitMQ-171717?style=for-the-badge&logo=rabbitmq&logoColor=ffffff" alt="RabbitMQ">
 
