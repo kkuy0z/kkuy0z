@@ -31,7 +31,7 @@
 
 # Olá, eu sou a Eloise.
 
-**Desenvolvedora Web · Designer Gráfica · Artista Digital**
+**Desenvolvimento de Sistemas · Desenvolvimento Web · Tecnologia**
 
 
 
