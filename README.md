@@ -208,7 +208,7 @@ Contato direto para propostas e oportunidades.
 
 <br>
 
-<sub>ESTATÍSTICAS GERADAS POR SERVIÇOS EXTERNOS　/　PODEM LEVAR ALGUNS INSTANTES PARA CARREGAR</sub>
+
 
 </div>
 
