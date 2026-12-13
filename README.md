@@ -105,18 +105,50 @@ Projetos próprios, testes e evolução contínua.
 
 ## Connect
 
-Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar sobre oportunidades, estes são meus canais:
+Estou aberta a conversas sobre desenvolvimento, colaboração em projetos e oportunidades de início de carreira em tecnologia.
 
-<br>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/kkuy0z"><img src="https://img.shields.io/badge/GITHUB-REPOSITÓRIOS-111111?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/eloise-arruda-borges"><img src="https://img.shields.io/badge/LINKEDIN-PERFIL-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn"></a>
-<a href="https://github.com/kkuy0z/portfolio"><img src="https://img.shields.io/badge/PORTFÓLIO-PROJETOS-111111?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfólio"></a>
-<a href="mailto:eloisearrudaborges@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-CONTATO-111111?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="E-mail"></a>
+**LINKEDIN**
 
-<br>
+<a href="https://www.linkedin.com/in/eloise-arruda-borges">linkedin.com/in/eloise-arruda-borges</a>
 
-<sub></sub>
+Networking e contato profissional.
+
+</td>
+<td width="50%" valign="top">
+
+**GITHUB**
+
+<a href="https://github.com/kkuy0z">github.com/kkuy0z</a>
+
+Repositórios, projetos e código.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**PORTFÓLIO**
+
+<a href="https://github.com/kkuy0z/portfolio">Acessar portfólio</a>
+
+Projetos selecionados e experiências práticas.
+
+</td>
+<td width="50%" valign="top">
+
+**E-MAIL**
+
+<a href="mailto:eloisearrudaborges@gmail.com">eloisearrudaborges@gmail.com</a>
+
+Contato direto para propostas e oportunidades.
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -163,12 +195,16 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 <br><br>
 
+<div align="center">
+
 <img src="https://github-readme-stats.vercel.app/api?username=kkuy0z&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&ring_color=ffffff" alt="Estatísticas do GitHub" width="49%">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kkuy0z&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Linguagens mais utilizadas" width="41%">
 
 <br><br>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=kkuy0z&hide_border=true&background=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="Sequência de contribuições" width="70%">
+
+</div>
 
 <br>
 
@@ -188,7 +224,11 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 <br>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kkuy0z&theme=github_dark" alt="Gráfico de atividade no GitHub" width="100%">
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kkuy0z&theme=github_dark" alt="Resumo de atividade no GitHub" width="100%">
+
+</div>
 
 <br><br>
 
