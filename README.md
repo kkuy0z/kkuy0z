@@ -31,15 +31,19 @@
 
 </div>
 
+<div align="center">
+
 Sou estudante de Desenvolvimento de Sistemas e desenvolvedora em formação. Tenho interesse em criar aplicações web que resolvam problemas reais — desde a construção de interfaces até a implementação de funcionalidades, APIs e integração com bancos de dados.
 
 Gosto de entender como cada parte de um sistema funciona e trabalhar na conexão entre elas. Nos meus projetos, busco unir organização, funcionalidade e uma experiência de uso clara.
 
 <sub>BETIM — MINAS GERAIS, BRASIL　/　EM FORMAÇÃO　/　2026</sub>
 
+</div>
+
 ---
 
-<div align="center">
+<div align="left">
 
 <sub>02　/　PERFIL</sub>
 
@@ -65,11 +69,31 @@ Acredito que evoluir como desenvolvedora envolve curiosidade, prática e atenç�
 - Aprendizado contínuo e boas práticas de desenvolvimento.
 
 </td>
-<td width="38%" align="center" valign="middle">
+<td width="38%" valign="top">
 
-<img src="./assets/astronaut-pixel.svg" alt="Astronauta em pixel art" width="100%">
+**[ FOCO ATUAL ]**
 
-<sub>EXPLORANDO NOVAS POSSIBILIDADES</sub>
+<sub>01 / DESENVOLVIMENTO WEB</sub>
+
+Interfaces, aplicações e experiências digitais.
+
+<br>
+
+<sub>02 / BACK-END & APIS</sub>
+
+Regras de negócio, integração e comunicação entre serviços.
+
+<br>
+
+<sub>03 / DADOS</sub>
+
+Modelagem, consultas SQL e persistência de informações.
+
+<br>
+
+<sub>04 / PRÁTICA</sub>
+
+Projetos próprios, testes e evolução contínua.
 
 </td>
 </tr>
@@ -110,9 +134,11 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 </div>
 
+<div align="center">
+
 **Front-end**
 
-<div align="left">
+<div align="center">
 <img src="https://img.shields.io/badge/HTML5-171717?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
 <img src="https://img.shields.io/badge/CSS3-171717?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
 <img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
@@ -122,7 +148,7 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 **Back-end e integração**
 
-<div align="left">
+<div align="center">
 <img src="https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
 <img src="https://img.shields.io/badge/Express-171717?style=for-the-badge&logo=express&logoColor=white" alt="Express">
 <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -132,7 +158,7 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 **Dados e mensageria**
 
-<div align="left">
+<div align="center">
 <img src="https://img.shields.io/badge/MySQL-171717?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 <img src="https://img.shields.io/badge/SQL-171717?style=for-the-badge" alt="SQL">
 <img src="https://img.shields.io/badge/JSON-171717?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
@@ -141,13 +167,15 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 **Ferramentas e ecossistema**
 
-<div align="left">
+<div align="center">
 <img src="https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 <img src="https://img.shields.io/badge/Chart.js-171717?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js">
 <img src="https://img.shields.io/badge/PWA-171717?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA">
 <img src="https://img.shields.io/badge/Railway-171717?style=for-the-badge&logo=railway&logoColor=white" alt="Railway">
 <img src="https://img.shields.io/badge/Render-171717?style=for-the-badge&logo=render&logoColor=white" alt="Render">
+</div>
+
 </div>
 
 ---
