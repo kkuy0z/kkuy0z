@@ -4,7 +4,7 @@
 
 <br>
 
-<sub>　ARQUIVO PESSOAL　/　WEB & SOFTWARE　/　EDIÇÃO 2026　</sub>
+<sub></sub>
 
 <br><br>
 
@@ -15,7 +15,7 @@
 
 <br><br>
 
-<sub>Y2K DIGITAL AESTHETIC　　PRETO / BRANCO / CROMO</sub>
+<sub></sub>
 
 </div>
 
@@ -37,7 +37,7 @@ Sou estudante de Desenvolvimento de Sistemas e desenvolvedora em formação. Ten
 
 Gosto de entender como cada parte de um sistema funciona e trabalhar na conexão entre elas. Nos meus projetos, busco unir organização, funcionalidade e uma experiência de uso clara.
 
-<sub>BETIM — MINAS GERAIS, BRASIL　/　EM FORMAÇÃO　/　2026</sub>
+<sub></sub>
 
 </div>
 
@@ -118,7 +118,7 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 <br>
 
-<sub>RESPOSTAS E CONTATOS　/　LINKS DIRETOS</sub>
+<sub></sub>
 
 </div>
 
@@ -130,7 +130,7 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 ## Tech Stack
 
-<sub>TECNOLOGIAS COM AS QUAIS ESTUDO E DESENVOLVO PROJETOS</sub>
+<sub></sub>
 
 <br><br>
 
@@ -206,11 +206,11 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 ## Activity Graph
 
-<sub>CONTRIBUIÇÕES PÚBLICAS AO LONGO DO TEMPO</sub>
+<sub></sub>
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kkuy0z&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&area_color=30363d&hide_border=true&custom_title=Atividade%20no%20GitHub" alt="Gráfico de atividade no GitHub" width="100%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kkuy0z&theme=github_dark" alt="Gráfico de atividade no GitHub" width="100%">
 
 <br><br>
 
@@ -222,6 +222,6 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 <br>
 
-<sub>FIM DO ARQUIVO　/　PRETO · BRANCO · CROMO</sub>
+<sub></sub>
 
 </div>
