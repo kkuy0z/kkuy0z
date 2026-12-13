@@ -1,41 +1,97 @@
 
+<!--
+  ELOISE A. BORGES — GITHUB PROFILE
+  Y2K DIGITAL ARCHIVE / PROFESSIONAL EDITION
+  Palette: Black · White · Silver · Graphite
+-->
+
 <div align="center">
 
-<img src="./banner-new.jpg" alt="Eloise A. Borges — Desenvolvedora Full Stack" width="100%">
+<img src="./banner-new.jpg" alt="Eloise A. Borges — Full Stack Developer" width="100%">
 
 <br>
 
-<code>FULL STACK DEVELOPMENT</code> &nbsp; <code>WEB ENGINEERING</code> &nbsp; <code>DIGITAL PRODUCTS</code>
+<sub>PERSONAL DIGITAL ARCHIVE &nbsp;·&nbsp; WEB DEVELOPMENT &nbsp;·&nbsp; SOFTWARE ENGINEERING</sub>
 
-**Desenvolvimento web com foco em arquitetura, integração e experiência de uso.**
+<br><br>
 
-<br>
+<a href="https://github.com/kkuy0z">
+<img src="https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+</a>
+<a href="https://www.linkedin.com/in/eloise-arruda-borges">
+<img src="https://img.shields.io/badge/LINKEDIN-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="mailto:eloisearrudaborges@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-111111?style=flat-square&logo=gmail&logoColor=white" alt="E-mail">
+</a>
 
-<a href="https://github.com/kkuy0z">GitHub</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/eloise-arruda-borges">LinkedIn</a> &nbsp;·&nbsp;
-<a href="mailto:eloisearrudaborges@gmail.com">E-mail</a>
+<br><br>
+
+<sub>✦ BUILDING DIGITAL EXPERIENCES WITH PURPOSE ✦</sub>
 
 </div>
 
 ---
 
-## Sobre
+<div align="center">
 
-Sou **Eloise A. Borges**, desenvolvedora Full Stack com formação técnica em Desenvolvimento de Sistemas. Desenvolvo projetos próprios envolvendo interfaces web, APIs, serviços de back-end e bancos de dados relacionais.
+`01 — PROFILE INFORMATION`
 
-Tenho interesse especial na construção de aplicações completas: desde a organização da interface até as regras de negócio, integração entre serviços e persistência de dados.
+</div>
 
-Entre meus principais projetos está o **GoSchool**, uma plataforma de gestão escolar que reúne diferentes módulos em uma arquitetura baseada em serviços Node.js, Express e MySQL.
+## About me
 
-- **Formação:** Ensino Médio Integrado ao Técnico em Desenvolvimento de Sistemas — Escola Estadual Newton Amaral (2024–2026).
-- **Localização:** Betim, Minas Gerais — Brasil.
-- **Objetivo:** primeira oportunidade profissional em desenvolvimento de software.
+Sou **Eloise A. Borges**, desenvolvedora Full Stack com formação técnica em Desenvolvimento de Sistemas. Trabalho em projetos próprios que envolvem desenvolvimento de interfaces, APIs, serviços de back-end e bancos de dados relacionais.
 
-<sub>OPEN TO ENTRY-LEVEL OPPORTUNITIES</sub>
+Meu interesse está na construção de aplicações completas, compreendendo desde a experiência do usuário até a arquitetura, as regras de negócio e a comunicação entre diferentes componentes.
 
-## Tecnologias
+Um dos principais projetos que desenvolvo é o **GoSchool**, uma plataforma de gestão escolar estruturada em serviços Node.js e Express, com MySQL, RabbitMQ e interface PWA.
 
-Ferramentas e tecnologias utilizadas nos meus projetos e estudos, organizadas por área de desenvolvimento.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**EDUCATION**
+
+Ensino Médio Integrado ao Técnico em Desenvolvimento de Sistemas.
+
+Escola Estadual Newton Amaral · 2024–2026
+
+</td>
+<td width="50%" valign="top">
+
+**LOCATION**
+
+Betim, Minas Gerais
+
+Brasil
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+**CURRENT OBJECTIVE**
+
+Em busca da primeira oportunidade profissional em desenvolvimento de software, com interesse em desenvolvimento web e engenharia de aplicações.
+
+</td>
+</tr>
+</table>
+
+<sub><code>PROFILE STATUS: OPEN TO OPPORTUNITIES</code></sub>
+
+---
+
+<div align="center">
+
+`02 — TECHNOLOGY INDEX`
+
+</div>
+
+## Technical stack
+
+Tecnologias utilizadas em projetos e estudos, organizadas conforme sua aplicação no desenvolvimento.
 
 ### Front-end
 
@@ -47,7 +103,7 @@ Ferramentas e tecnologias utilizadas nos meus projetos e estudos, organizadas po
 <img src="https://img.shields.io/badge/Tailwind_CSS-171717?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
 </p>
 
-Interfaces responsivas, componentes, comportamento no navegador e integração com APIs.
+Interfaces responsivas, componentes, comportamento no navegador e integração com serviços externos.
 
 ### Back-end
 
@@ -61,211 +117,252 @@ Interfaces responsivas, componentes, comportamento no navegador e integração c
 
 Desenvolvimento de serviços, rotas HTTP, regras de negócio e comunicação entre aplicações.
 
-### Banco de dados e infraestrutura
+### Data & infrastructure
 
 <p>
 <img src="https://img.shields.io/badge/MySQL-171717?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
 <img src="https://img.shields.io/badge/SQL-171717?style=flat-square" alt="SQL">
+<img src="https://img.shields.io/badge/JSON-171717?style=flat-square&logo=json&logoColor=white" alt="JSON">
 <img src="https://img.shields.io/badge/RabbitMQ-171717?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
 <img src="https://img.shields.io/badge/Git-171717?style=flat-square&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/Render-171717?style=flat-square&logo=render&logoColor=white" alt="Render">
-<img src="https://img.shields.io/badge/Railway-171717?style=flat-square&logo=railway&logoColor=white" alt="Railway">
 </p>
 
-Modelagem relacional, consultas SQL, versionamento, mensageria e implantação de aplicações.
+Modelagem relacional, consultas SQL, versionamento e processamento assíncrono.
 
-### Outras ferramentas
+### Tools & deployment
 
 <p>
 <img src="https://img.shields.io/badge/Chart.js-171717?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js">
 <img src="https://img.shields.io/badge/PWA-171717?style=flat-square&logo=pwa&logoColor=white" alt="PWA">
-<img src="https://img.shields.io/badge/JSON-171717?style=flat-square&logo=json&logoColor=white" alt="JSON">
+<img src="https://img.shields.io/badge/Render-171717?style=flat-square&logo=render&logoColor=white" alt="Render">
+<img src="https://img.shields.io/badge/Railway-171717?style=flat-square&logo=railway&logoColor=white" alt="Railway">
 </p>
+
+Visualização de dados, aplicações web progressivas e implantação de aplicações.
 
 ---
 
-## Projetos em destaque
+<div align="center">
 
-Projetos desenvolvidos para explorar diferentes aspectos da engenharia de software, desde aplicações web até sistemas com múltiplos serviços.
+`03 — SELECTED PROJECTS`
 
-### 01. GoSchool
-**Plataforma de gestão escolar**
+</div>
+
+## Selected work
+
+Projetos que representam minha experiência prática com desenvolvimento web, integração de sistemas e organização de aplicações.
+
+### 01 / GoSchool
+
+**School Management Platform**
 
 <a href="https://github.com/kkuy0z/goschool">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-171717?style=flat-square&logo=github&logoColor=white" alt="Ver repositório">
+<img src="https://img.shields.io/badge/OPEN_REPOSITORY-111111?style=flat-square&logo=github&logoColor=white" alt="GoSchool repository">
 </a>
 
-Plataforma que integra módulos acadêmicos e administrativos em um único sistema. O projeto contempla gestão de usuários e turmas, reservas, cardápio, acompanhamento acadêmico, notificações, estoque, desperdício e privacidade.
+Plataforma de gestão escolar que reúne funcionalidades acadêmicas e administrativas em uma aplicação integrada. O sistema contempla usuários, turmas, reservas, cardápio, acompanhamento acadêmico, notificações, estoque, desperdício e privacidade.
 
-**Implementação técnica**
+**Architecture & implementation**
+
 - Serviços Node.js e Express organizados por domínio.
-- Gateway responsável pelo encaminhamento das requisições.
+- Gateway para encaminhamento de requisições.
 - MySQL como banco de dados principal.
 - RabbitMQ para processamento assíncrono.
-- Interface web responsiva com suporte a PWA.
-- Testes automatizados de infraestrutura, autorização e fluxos de API.
+- Interface responsiva com suporte a PWA.
+- Testes automatizados de infraestrutura, autorização e APIs.
+
+<sub>STACK</sub>
 
 `JavaScript` `Node.js` `Express` `MySQL` `RabbitMQ` `PWA`
 
 ---
 
-### 02. Fraga Lanches
-**Sistema de pedidos e gestão de operações**
+### 02 / Fraga Lanches
+
+**Order & Operations Platform**
 
 <a href="https://github.com/kkuy0z/fraga-lanches">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-171717?style=flat-square&logo=github&logoColor=white" alt="Ver repositório">
+<img src="https://img.shields.io/badge/OPEN_REPOSITORY-111111?style=flat-square&logo=github&logoColor=white" alt="Fraga Lanches repository">
 </a>
 
-Aplicação Full Stack para gerenciamento de operações de uma lanchonete. O sistema contempla catálogo, pedidos, checkout, entregas, cozinha, notificações, avaliações, administração e área do cliente.
+Sistema Full Stack para gerenciamento de operações de uma lanchonete. Abrange catálogo, pedidos, checkout, entregas, cozinha, notificações, avaliações, administração e área do cliente.
 
-**Implementação técnica**
+**Architecture & implementation**
+
 - Gateway HTTP e WebSocket.
 - Serviços Express separados por responsabilidade.
 - Persistência de dados com MySQL.
 - Comunicação em tempo real por WebSockets.
 - Integração entre os fluxos de pedidos e operações.
 
+<sub>STACK</sub>
+
 `JavaScript` `Node.js` `Express` `MySQL` `REST APIs` `WebSockets`
 
 ---
 
-### 03. VITAMET
-**Sistema de gestão veterinária**
+### 03 / VITAMET
+
+**Veterinary Management**
 
 <a href="https://github.com/Kr-kenTech/VITAMET">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-171717?style=flat-square&logo=github&logoColor=white" alt="Ver repositório">
+<img src="https://img.shields.io/badge/OPEN_REPOSITORY-111111?style=flat-square&logo=github&logoColor=white" alt="VITAMET repository">
 </a>
 
-Projeto voltado à gestão veterinária, com foco na organização de informações administrativas e rotinas de atendimento.
+Projeto de gestão veterinária voltado à organização de informações administrativas e rotinas de atendimento.
 
 ---
 
-### 04. Minyu Restaurante
-**Projeto web para restaurante**
+### 04 / Minyu Restaurante
+
+**Restaurant Web Project**
 
 <a href="https://github.com/kkuy0z/Minyu-Restaurante">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-171717?style=flat-square&logo=github&logoColor=white" alt="Ver repositório">
+<img src="https://img.shields.io/badge/OPEN_REPOSITORY-111111?style=flat-square&logo=github&logoColor=white" alt="Minyu Restaurante repository">
 </a>
 
-Aplicação web que trabalha a apresentação digital de um restaurante e a organização de suas informações.
+Aplicação web para apresentação digital de um restaurante e organização de suas informações.
 
 `HTML` `CSS` `JavaScript` `JSON`
 
 ---
 
-### 05. Sistema de Reservas
-**Agendamento e gerenciamento de recursos**
+### 05 / Sistema de Reservas
 
-Sistema desenvolvido para consulta de disponibilidade e organização de reservas, com operações de registro e gerenciamento de horários.
+**Resource Scheduling**
+
+Aplicação para consulta de disponibilidade e gerenciamento de reservas, com operações de registro e organização de horários.
 
 `HTML` `CSS` `JavaScript` `MySQL`
 
-<sub>Repositório privado.</sub>
+<sub>PRIVATE REPOSITORY</sub>
 
 ---
 
-### 06. Portfolio
-**Website pessoal**
+### 06 / Portfolio
+
+**Personal Website**
 
 <a href="https://github.com/kkuy0z/portfolio">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-171717?style=flat-square&logo=github&logoColor=white" alt="Ver repositório">
+<img src="https://img.shields.io/badge/OPEN_REPOSITORY-111111?style=flat-square&logo=github&logoColor=white" alt="Portfolio repository">
 </a>
 
-Website pessoal desenvolvido para apresentar minha trajetória, tecnologias e projetos.
+Website pessoal para apresentação profissional, tecnologias e projetos.
 
 `HTML` `CSS` `JavaScript` `Tailwind CSS`
 
 <div align="center">
 
-<a href="https://github.com/kkuy0z?tab=repositories">Explorar todos os repositórios →</a>
+<a href="https://github.com/kkuy0z?tab=repositories">VIEW ALL REPOSITORIES ↗</a>
 
 </div>
 
 ---
 
-## Abordagem de desenvolvimento
+<div align="center">
 
-Nos projetos, procuro trabalhar com organização de código, separação de responsabilidades e integração consistente entre as diferentes camadas de uma aplicação.
+`04 — DEVELOPMENT PRINCIPLES`
 
-| Área | Prática |
+</div>
+
+## Engineering approach
+
+| Area | Approach |
 |---|---|
-| Arquitetura | Organização de módulos e serviços por responsabilidade. |
+| Architecture | Separação de módulos e responsabilidades por domínio. |
 | Back-end | Desenvolvimento de APIs e regras de negócio. |
-| Banco de dados | Modelagem relacional e operações SQL. |
-| Integração | Comunicação entre serviços e aplicações. |
-| Mensageria | Processamento assíncrono com RabbitMQ. |
-| Tempo real | Comunicação por WebSockets. |
-| Qualidade | Testes de infraestrutura, autorização e APIs. |
-| Interface | Responsividade e atenção à experiência de uso. |
+| Data | Modelagem relacional e operações SQL. |
+| Integration | Comunicação entre serviços e aplicações. |
+| Messaging | Processamento assíncrono com RabbitMQ. |
+| Real-time | Eventos e comunicação via WebSockets. |
+| Quality | Testes de infraestrutura, autorização e fluxos de API. |
+| Interface | Responsividade e organização da experiência de uso. |
 
-### Fluxo de comunicação
+### Application flow
 
 ```text
-          CLIENT APPLICATION
+             CLIENT / PWA
                   |
-                  | HTTP / JSON
+                  | HTTP · JSON
                   v
-             API GATEWAY
+              API GATEWAY
                   |
           +-------+-------+
           |               |
           v               v
-    DOMAIN SERVICES    MESSAGE QUEUE
+    DOMAIN SERVICES   MESSAGE QUEUE
           |               |
           v               v
         MySQL           WORKERS
 ```
 
-<sub>Representação conceitual dos padrões utilizados nos projetos.</sub>
+<sub>SIMPLIFIED ARCHITECTURE — REPRESENTATION OF PATTERNS USED ACROSS PROJECTS</sub>
 
 ---
 
-## GitHub
+<div align="center">
+
+`05 — GITHUB ACTIVITY`
+
+</div>
+
+## GitHub analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kkuy0z&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=B8B8B8&icon_color=FFFFFF" alt="Estatísticas do GitHub" width="49%">
+<img src="https://github-readme-stats.vercel.app/api?username=kkuy0z&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C0C0C0&icon_color=FFFFFF" alt="GitHub statistics" width="49%">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kkuy0z&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=B8B8B8" alt="Linguagens mais utilizadas" width="49%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kkuy0z&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C0C0C0" alt="Most used languages" width="49%">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kkuy0z&background=0D1117&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=B8B8B8&currStreakLabel=FFFFFF&sideLabels=B8B8B8&dates=777777&border=0D1117" alt="Sequência de contribuições" width="70%">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kkuy0z&background=0D1117&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=C0C0C0&currStreakLabel=FFFFFF&sideLabels=C0C0C0&dates=808080&border=0D1117" alt="GitHub contribution streak" width="70%">
+
+<sub>PUBLIC CONTRIBUTION DATA · AUTOMATICALLY GENERATED</sub>
 
 </div>
 
 ---
 
-## Em desenvolvimento
+<div align="center">
 
-Atualmente, meus estudos e projetos estão concentrados em:
+`06 — CURRENT DEVELOPMENT`
 
-- Desenvolvimento de aplicações Full Stack.
+</div>
+
+## Current focus
+
+- Evolução em desenvolvimento Full Stack.
 - Arquitetura e integração de serviços.
 - Modelagem e gerenciamento de bancos de dados.
-- Construção de interfaces responsivas.
-- Testes e confiabilidade de aplicações.
-- Evolução de projetos pessoais para cenários mais completos.
+- Desenvolvimento de interfaces responsivas.
+- Testes, confiabilidade e manutenção de aplicações.
 
 ---
 
-## Contato
-
-Tenho interesse em oportunidades de entrada na área de tecnologia, especialmente desenvolvimento web e engenharia de software.
-
 <div align="center">
 
-<a href="https://github.com/kkuy0z">
-<img src="https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-</a>
-<a href="https://www.linkedin.com/in/eloise-arruda-borges">
-<img src="https://img.shields.io/badge/LinkedIn-171717?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="mailto:eloisearrudaborges@gmail.com">
-<img src="https://img.shields.io/badge/E--mail-171717?style=flat-square&logo=gmail&logoColor=white" alt="E-mail">
-</a>
+`07 — CONNECTION`
+
+## Contact
+
+Aberta a oportunidades de entrada na área de tecnologia, especialmente em desenvolvimento web e engenharia de software.
+
+<br>
+
+<a href="https://github.com/kkuy0z">GITHUB</a>
+&nbsp; / &nbsp;
+<a href="https://www.linkedin.com/in/eloise-arruda-borges">LINKEDIN</a>
+&nbsp; / &nbsp;
+<a href="mailto:eloisearrudaborges@gmail.com">E-MAIL</a>
 
 <br><br>
 
-<sub><code>ELOISE A. BORGES · DIGITAL PROFILE · 2026</code></sub>
+<img src="https://img.shields.io/badge/DIGITAL_ARCHIVE-ONLINE-171717?style=flat-square&labelColor=000000" alt="Digital archive online">
+
+<br>
+
+<sub>ELOISE A. BORGES · DIGITAL PROFILE · 2026</sub>
+
+<sub>DESIGNED WITH INTENTION. DEVELOPED WITH PURPOSE.</sub>
 
 </div>
