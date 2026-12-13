@@ -21,7 +21,7 @@
 
 ---
 
-<div align="left">
+<div align="center">
 
 <sub>01　/　APRESENTAÇÃO</sub>
 
@@ -29,9 +29,7 @@
 
 **Desenvolvimento de Sistemas · Desenvolvimento Web · Tecnologia**
 
-</div>
 
-<div align="center">
 
 Sou estudante de Desenvolvimento de Sistemas e desenvolvedora em formação. Tenho interesse em criar aplicações web que resolvam problemas reais — desde a construção de interfaces até a implementação de funcionalidades, APIs e integração com bancos de dados.
 
