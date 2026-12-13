@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 <img src="./banner-new.jpg" alt="Eloise A. Borges — banner" width="100%">
 
@@ -21,7 +21,7 @@
 
 ---
 
-<div align="center">
+<div align="left">
 
 <sub>01　/　APRESENTAÇÃO</sub>
 
@@ -101,7 +101,7 @@ Projetos próprios, testes e evolução contínua.
 
 ---
 
-<div align="center">
+<div align="left">
 
 <sub>03　/　CANAL DE CONTATO</sub>
 
@@ -124,7 +124,7 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 ---
 
-<div align="center">
+<div align="left">
 
 <sub>04　/　FERRAMENTAS E TECNOLOGIAS</sub>
 
@@ -175,7 +175,7 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 </div>
 ---
 
-<div align="center">
+<div align="left">
 
 <sub>05　/　DADOS DO PERFIL</sub>
 
@@ -200,7 +200,7 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 ---
 
-<div align="center">
+<div align="left">
 
 <sub>06　/　LINHA DO TEMPO</sub>
 
