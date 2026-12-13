@@ -166,7 +166,6 @@ Contato direto para propostas e oportunidades.
 <img src="https://img.shields.io/static/v1?label=CSS3&message=%E2%80%8B&color=171717&labelColor=171717&style=for-the-badge&logo=css3&logoColor=ffffff" alt="CSS3">
 <img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=ffffff" alt="JavaScript">
 <img src="https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=ffffff" alt="React">
-<img src="https://img.shields.io/badge/Tailwind_CSS-171717?style=for-the-badge&logo=tailwindcss&logoColor=ffffff" alt="Tailwind CSS">
 <img src="https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=nodedotjs&logoColor=ffffff" alt="Node.js">
 <img src="https://img.shields.io/badge/Express-171717?style=for-the-badge&logo=express&logoColor=ffffff" alt="Express">
 <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=ffffff" alt="Python">
