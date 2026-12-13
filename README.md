@@ -107,7 +107,7 @@ Projetos próprios, testes e evolução contínua.
 
 Estou aberta a conversas sobre desenvolvimento, colaboração em projetos e oportunidades de início de carreira em tecnologia.
 
-<table>
+<table align="center">
 <tr>
 <td width="50%" valign="top">
 
