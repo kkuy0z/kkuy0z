@@ -4,7 +4,7 @@
 
 <br>
 
-<sub>✳　ARQUIVO PESSOAL　/　WEB & SOFTWARE　/　EDIÇÃO 2026　✳</sub>
+<sub>　ARQUIVO PESSOAL　/　WEB & SOFTWARE　/　EDIÇÃO 2026　</sub>
 
 <br><br>
 
@@ -15,7 +15,7 @@
 
 <br><br>
 
-<sub>Y2K DIGITAL AESTHETIC　✳　PRETO / BRANCO / CROMO</sub>
+<sub>Y2K DIGITAL AESTHETIC　　PRETO / BRANCO / CROMO</sub>
 
 </div>
 
@@ -132,52 +132,45 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 <sub>TECNOLOGIAS COM AS QUAIS ESTUDO E DESENVOLVO PROJETOS</sub>
 
-</div>
-
-<div align="center">
+<br><br>
 
 **Front-end**
 
-<div align="center">
-<img src="https://img.shields.io/badge/HTML5-171717?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-171717?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
-<img src="https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=white" alt="React">
-<img src="https://img.shields.io/badge/Tailwind_CSS-171717?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-</div>
+<img src="https://img.shields.io/badge/HTML5?style=for-the-badge&color=171717&labelColor=171717&logo=html5&logoColor=ffffff" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3?style=for-the-badge&color=171717&labelColor=171717&logo=css3&logoColor=ffffff" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript?style=for-the-badge&color=171717&labelColor=171717&logo=javascript&logoColor=ffffff" alt="JavaScript">
+<img src="https://img.shields.io/badge/React?style=for-the-badge&color=171717&labelColor=171717&logo=react&logoColor=ffffff" alt="React">
+<img src="https://img.shields.io/badge/Tailwind_CSS?style=for-the-badge&color=171717&labelColor=171717&logo=tailwindcss&logoColor=ffffff" alt="Tailwind CSS">
+
+<br><br>
 
 **Back-end e integração**
 
-<div align="center">
-<img src="https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/Express-171717?style=for-the-badge&logo=express&logoColor=white" alt="Express">
-<img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/REST_API-171717?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API">
-<img src="https://img.shields.io/badge/WebSocket-171717?style=for-the-badge" alt="WebSocket">
-</div>
+<img src="https://img.shields.io/badge/Node.js?style=for-the-badge&color=171717&labelColor=171717&logo=nodedotjs&logoColor=ffffff" alt="Node.js">
+<img src="https://img.shields.io/badge/Express?style=for-the-badge&color=171717&labelColor=171717&logo=express&logoColor=ffffff" alt="Express">
+<img src="https://img.shields.io/badge/Python?style=for-the-badge&color=171717&labelColor=171717&logo=python&logoColor=ffffff" alt="Python">
+<img src="https://img.shields.io/badge/REST_API?style=for-the-badge&color=171717&labelColor=171717&logo=fastapi&logoColor=ffffff" alt="REST API">
+<img src="https://img.shields.io/badge/WebSocket?style=for-the-badge&color=171717&labelColor=171717" alt="WebSocket">
+
+<br><br>
 
 **Dados e mensageria**
 
-<div align="center">
-<img src="https://img.shields.io/badge/MySQL-171717?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-<img src="https://img.shields.io/badge/SQL-171717?style=for-the-badge" alt="SQL">
-<img src="https://img.shields.io/badge/JSON-171717?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
-<img src="https://img.shields.io/badge/RabbitMQ-171717?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
-</div>
+<img src="https://img.shields.io/badge/MySQL?style=for-the-badge&color=171717&labelColor=171717&logo=mysql&logoColor=ffffff" alt="MySQL">
+<img src="https://img.shields.io/badge/SQL?style=for-the-badge&color=171717&labelColor=171717" alt="SQL">
+<img src="https://img.shields.io/badge/JSON?style=for-the-badge&color=171717&labelColor=171717&logo=json&logoColor=ffffff" alt="JSON">
+<img src="https://img.shields.io/badge/RabbitMQ?style=for-the-badge&color=171717&labelColor=171717&logo=rabbitmq&logoColor=ffffff" alt="RabbitMQ">
+
+<br><br>
 
 **Ferramentas e ecossistema**
 
-<div align="center">
-<img src="https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-<img src="https://img.shields.io/badge/Chart.js-171717?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js">
-<img src="https://img.shields.io/badge/PWA-171717?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA">
-<img src="https://img.shields.io/badge/Railway-171717?style=for-the-badge&logo=railway&logoColor=white" alt="Railway">
-<img src="https://img.shields.io/badge/Render-171717?style=for-the-badge&logo=render&logoColor=white" alt="Render">
-</div>
-
-</div>
-
+<img src="https://img.shields.io/badge/Git?style=for-the-badge&color=171717&labelColor=171717&logo=git&logoColor=ffffff" alt="Git">
+<img src="https://img.shields.io/badge/GitHub?style=for-the-badge&color=171717&labelColor=171717&logo=github&logoColor=ffffff" alt="GitHub">
+<img src="https://img.shields.io/badge/Chart.js?style=for-the-badge&color=171717&labelColor=171717&logo=chartdotjs&logoColor=ffffff" alt="Chart.js">
+<img src="https://img.shields.io/badge/PWA?style=for-the-badge&color=171717&labelColor=171717&logo=pwa&logoColor=ffffff" alt="PWA">
+<img src="https://img.shields.io/badge/Railway?style=for-the-badge&color=171717&labelColor=171717&logo=railway&logoColor=ffffff" alt="Railway">
+<img src="https://img.shields.io/badge/Render?style=for-the-badge&color=171717&labelColor=171717&logo=render&logoColor=ffffff" alt="Render">
 ---
 
 <div align="center">
@@ -223,7 +216,7 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 <br>
 
-<sub>ＥＬＯＩＳＥ　Ａ．　ＢＯＲＧＥＳ　✳　２０２６</sub>
+<sub>ＥＬＯＩＳＥ　Ａ．　ＢＯＲＧＥＳ　　２０２６</sub>
 
 <br>
 
