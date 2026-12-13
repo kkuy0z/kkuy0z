@@ -1,52 +1,75 @@
 <div align="center">
 
-<img src="./banner-new.jpg" alt="Eloise A. Borges — banner original" width="100%">
+<img src="./banner-new.jpg" alt="Eloise A. Borges — banner" width="100%">
 
 <br>
 
-<sub>ＰＥＲＳＯＮＡＬ　ＤＩＧＩＴＡＬ　ＳＰＡＣＥ　／　ＥＳＴ. ２０００</sub>
+<sub>✳　ARQUIVO PESSOAL　/　WEB & SOFTWARE　/　EDIÇÃO 2026　✳</sub>
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/eloise-arruda-borges"><img src="https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge&logo=linkedin&logoColor=e6edf3" alt="LinkedIn"></a>
-<a href="https://github.com/kkuy0z"><img src="https://img.shields.io/badge/GITHUB-161b22?style=for-the-badge&logo=github&logoColor=e6edf3" alt="GitHub"></a>
-<a href="https://github.com/kkuy0z/portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-161b22?style=for-the-badge&logo=vercel&logoColor=e6edf3" alt="Portfolio"></a>
-<a href="mailto:eloisearrudaborges@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161b22?style=for-the-badge&logo=gmail&logoColor=e6edf3" alt="Email"></a>
+<a href="https://www.linkedin.com/in/eloise-arruda-borges"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn"></a>
+<a href="https://github.com/kkuy0z"><img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub"></a>
+<a href="https://github.com/kkuy0z/portfolio"><img src="https://img.shields.io/badge/PORTFÓLIO-111111?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfólio"></a>
+<a href="mailto:eloisearrudaborges@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-111111?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="E-mail"></a>
 
 <br><br>
 
-<sub>BLACK　／　WHITE　／　CHROME　✳　DIGITAL BRUTALISM</sub>
+<sub>Y2K DIGITAL AESTHETIC　✳　PRETO / BRANCO / CROMO</sub>
 
 </div>
 
 ---
 
 <div align="center">
-<sub>01　/　IDENTITY</sub>
-<h2>ABOUT ME</h2>
+
+<sub>01　/　APRESENTAÇÃO</sub>
+
+# Olá, eu sou a Eloise.
+
+**Desenvolvimento de Sistemas · Desenvolvimento Web · Tecnologia**
+
+</div>
+
+Sou estudante de Desenvolvimento de Sistemas e desenvolvedora em formação. Tenho interesse em criar aplicações web que resolvam problemas reais — desde a construção de interfaces até a implementação de funcionalidades, APIs e integração com bancos de dados.
+
+Gosto de entender como cada parte de um sistema funciona e trabalhar na conexão entre elas. Nos meus projetos, busco unir organização, funcionalidade e uma experiência de uso clara.
+
+<sub>BETIM — MINAS GERAIS, BRASIL　/　EM FORMAÇÃO　/　2026</sub>
+
+---
+
+<div align="center">
+
+<sub>02　/　PERFIL</sub>
+
+## Sobre mim
+
 </div>
 
 <table>
 <tr>
-<td width="66%" valign="top">
+<td width="62%" valign="top">
 
-### Eloise A. Borges
+Atualmente, estou concluindo o **Ensino Médio Integrado ao Técnico em Desenvolvimento de Sistemas**, na **Escola Estadual Newton Amaral**.
 
-Olá! Sou estudante de **Desenvolvimento de Sistemas** e desenvolvedora web em formação. Gosto de aprender novas tecnologias e transformar ideias em aplicações funcionais, explorando tanto a construção de interfaces quanto a lógica, APIs e bancos de dados por trás de cada projeto.
+Tenho explorado o desenvolvimento Full Stack, com foco em aplicações web, lógica de programação, estruturação de APIs e persistência de dados. Também me interesso por arquitetura de sistemas, integração entre serviços e desenvolvimento de interfaces.
 
-Atualmente, concentro meus estudos em desenvolvimento Full Stack, integração de serviços e construção de experiências digitais.
+Acredito que evoluir como desenvolvedora envolve curiosidade, prática e atenção aos detalhes. Por isso, procuro transformar o que estudo em projetos, testar abordagens diferentes e aprender durante o processo.
 
-- ▸ Ensino Médio Integrado ao Técnico em Desenvolvimento de Sistemas
-- ▸ Escola Estadual Newton Amaral · 2024–2026
-- ▸ Betim / Minas Gerais / Brasil
-- ▸ Interesse em desenvolvimento Web e Engenharia de Software
+**No momento, meus interesses estão em:**
+- Desenvolvimento Front-end e Back-end.
+- Aplicações web e integração de APIs.
+- Bancos de dados relacionais.
+- Experiência do usuário e organização de interfaces.
+- Aprendizado contínuo e boas práticas de desenvolvimento.
 
 </td>
-<td width="34%" align="center" valign="middle">
+<td width="38%" align="center" valign="middle">
 
-<img src="./assets/astronaut-pixel.svg" alt="Astronauta em pixel art flutuando no espaço" width="100%">
+<img src="./assets/astronaut-pixel.svg" alt="Astronauta em pixel art" width="100%">
 
-<sub>EXPLORING THE DIGITAL UNIVERSE</sub>
+<sub>EXPLORANDO NOVAS POSSIBILIDADES</sub>
 
 </td>
 </tr>
@@ -55,165 +78,100 @@ Atualmente, concentro meus estudos em desenvolvimento Full Stack, integração d
 ---
 
 <div align="center">
-<sub>02　/　DIGITAL TOOLKIT</sub>
-<h2>TECHNOLOGIES</h2>
-<sub>LANGUAGES · FRAMEWORKS · DATABASES · TOOLS</sub>
+
+<sub>03　/　CANAL DE CONTATO</sub>
+
+## Connect
+
+Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar sobre oportunidades, estes são meus canais:
+
+<br>
+
+<a href="https://github.com/kkuy0z"><img src="https://img.shields.io/badge/GITHUB-REPOSITÓRIOS-111111?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/eloise-arruda-borges"><img src="https://img.shields.io/badge/LINKEDIN-PERFIL-111111?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn"></a>
+<a href="https://github.com/kkuy0z/portfolio"><img src="https://img.shields.io/badge/PORTFÓLIO-PROJETOS-111111?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfólio"></a>
+<a href="mailto:eloisearrudaborges@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-CONTATO-111111?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="E-mail"></a>
+
+<br>
+
+<sub>RESPOSTAS E CONTATOS　/　LINKS DIRETOS</sub>
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>04　/　FERRAMENTAS E TECNOLOGIAS</sub>
+
+## Tech Stack
+
+<sub>TECNOLOGIAS COM AS QUAIS ESTUDO E DESENVOLVO PROJETOS</sub>
+
+</div>
+
+**Front-end**
+
+<div align="left">
+<img src="https://img.shields.io/badge/HTML5-171717?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-171717?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Tailwind_CSS-171717?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+</div>
+
+**Back-end e integração**
+
+<div align="left">
+<img src="https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Express-171717?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/REST_API-171717?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API">
+<img src="https://img.shields.io/badge/WebSocket-171717?style=for-the-badge" alt="WebSocket">
+</div>
+
+**Dados e mensageria**
+
+<div align="left">
+<img src="https://img.shields.io/badge/MySQL-171717?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/SQL-171717?style=for-the-badge" alt="SQL">
+<img src="https://img.shields.io/badge/JSON-171717?style=for-the-badge&logo=json&logoColor=white" alt="JSON">
+<img src="https://img.shields.io/badge/RabbitMQ-171717?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ">
+</div>
+
+**Ferramentas e ecossistema**
+
+<div align="left">
+<img src="https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/Chart.js-171717?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js">
+<img src="https://img.shields.io/badge/PWA-171717?style=for-the-badge&logo=pwa&logoColor=white" alt="PWA">
+<img src="https://img.shields.io/badge/Railway-171717?style=for-the-badge&logo=railway&logoColor=white" alt="Railway">
+<img src="https://img.shields.io/badge/Render-171717?style=for-the-badge&logo=render&logoColor=white" alt="Render">
+</div>
+
+---
+
+<div align="center">
+
+<sub>05　/　DADOS DO PERFIL</sub>
+
+## GitHub Stats
+
+<sub>UM PANORAMA DA MINHA ATIVIDADE E DOS REPOSITÓRIOS PÚBLICOS</sub>
+
 <br><br>
 
-<img src="https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=e6edf3" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-161b22?style=for-the-badge&logo=css3&logoColor=e6edf3" alt="CSS3">
-<img src="https://img.shields.io/badge/JAVASCRIPT-161b22?style=for-the-badge&logo=javascript&logoColor=e6edf3" alt="JavaScript">
-<img src="https://img.shields.io/badge/REACT-161b22?style=for-the-badge&logo=react&logoColor=e6edf3" alt="React">
-<img src="https://img.shields.io/badge/TAILWIND-161b22?style=for-the-badge&logo=tailwindcss&logoColor=e6edf3" alt="Tailwind CSS">
+<img src="https://github-readme-stats.vercel.app/api?username=kkuy0z&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&ring_color=ffffff" alt="Estatísticas do GitHub" width="49%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kkuy0z&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" alt="Linguagens mais utilizadas" width="41%">
+
+<br><br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kkuy0z&hide_border=true&background=0d1117&stroke=30363d&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=c9d1d9&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="Sequência de contribuições" width="70%">
 
 <br>
 
-<img src="https://img.shields.io/badge/NODE.JS-161b22?style=for-the-badge&logo=nodedotjs&logoColor=e6edf3" alt="Node.js">
-<img src="https://img.shields.io/badge/EXPRESS-161b22?style=for-the-badge&logo=express&logoColor=e6edf3" alt="Express">
-<img src="https://img.shields.io/badge/PYTHON-161b22?style=for-the-badge&logo=python&logoColor=e6edf3" alt="Python">
-<img src="https://img.shields.io/badge/REST_API-161b22?style=for-the-badge&logo=fastapi&logoColor=e6edf3" alt="REST APIs">
-<img src="https://img.shields.io/badge/WEBSOCKETS-161b22?style=for-the-badge" alt="WebSockets">
-
-<br>
-
-<img src="https://img.shields.io/badge/MYSQL-161b22?style=for-the-badge&logo=mysql&logoColor=e6edf3" alt="MySQL">
-<img src="https://img.shields.io/badge/SQL-161b22?style=for-the-badge" alt="SQL">
-<img src="https://img.shields.io/badge/JSON-161b22?style=for-the-badge&logo=json&logoColor=e6edf3" alt="JSON">
-<img src="https://img.shields.io/badge/RABBITMQ-161b22?style=for-the-badge&logo=rabbitmq&logoColor=e6edf3" alt="RabbitMQ">
-
-<br>
-
-<img src="https://img.shields.io/badge/GIT-161b22?style=for-the-badge&logo=git&logoColor=e6edf3" alt="Git">
-<img src="https://img.shields.io/badge/GITHUB-161b22?style=for-the-badge&logo=github&logoColor=e6edf3" alt="GitHub">
-<img src="https://img.shields.io/badge/CHART.JS-161b22?style=for-the-badge&logo=chartdotjs&logoColor=e6edf3" alt="Chart.js">
-<img src="https://img.shields.io/badge/PWA-161b22?style=for-the-badge&logo=pwa&logoColor=e6edf3" alt="PWA">
-<img src="https://img.shields.io/badge/RAILWAY-161b22?style=for-the-badge&logo=railway&logoColor=e6edf3" alt="Railway">
-<img src="https://img.shields.io/badge/RENDER-161b22?style=for-the-badge&logo=render&logoColor=e6edf3" alt="Render">
-
-</div>
-
----
-
-<div align="center">
-<sub>03　/　SELECTED WORKS</sub>
-<h2>PROJECTS</h2>
-<sub>A FEW THINGS I'VE BEEN BUILDING</sub>
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 — GoSchool
-
-**SCHOOL MANAGEMENT PLATFORM**
-
-Plataforma de gestão escolar com módulos acadêmicos e administrativos, controle de acesso, acompanhamento de desempenho e serviços integrados.
-
-<sub>NODE.JS · EXPRESS · MYSQL · RABBITMQ · PWA</sub>
-
-[↗ OPEN PROJECT](https://github.com/kkuy0z/goschool)
-
-</td>
-<td width="50%" valign="top">
-
-### 02 — Fraga Lanches
-
-**ORDER & OPERATIONS SYSTEM**
-
-Sistema Full Stack para operações de uma lanchonete, com pedidos, checkout, cozinha, entregas e comunicação em tempo real.
-
-<sub>JAVASCRIPT · NODE.JS · EXPRESS · MYSQL · WEBSOCKETS</sub>
-
-[↗ OPEN PROJECT](https://github.com/kkuy0z/fraga-lanches)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 — VITAMET
-
-**VETERINARY MANAGEMENT**
-
-Projeto de gestão veterinária voltado à organização de informações administrativas e rotinas de atendimento.
-
-<sub>HTML · CSS · JAVASCRIPT · MYSQL</sub>
-
-[↗ OPEN PROJECT](https://github.com/Kr-kenTech/VITAMET)
-
-</td>
-<td width="50%" valign="top">
-
-### 04 — Minyu Restaurante
-
-**RESTAURANT WEB EXPERIENCE**
-
-Experiência web para apresentação digital de um restaurante e organização de suas informações.
-
-<sub>HTML · CSS · JAVASCRIPT · JSON</sub>
-
-[↗ OPEN PROJECT](https://github.com/kkuy0z/Minyu-Restaurante)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 05 — Sistema de Reservas
-
-**RESOURCE SCHEDULING**
-
-Aplicação para consulta de disponibilidade e gerenciamento de reservas.
-
-<sub>HTML · CSS · JAVASCRIPT · MYSQL</sub>
-
-<sub>PRIVATE REPOSITORY</sub>
-
-</td>
-<td width="50%" valign="top">
-
-### 06 — Portfolio
-
-**PERSONAL WEBSITE**
-
-Website pessoal para apresentar minha trajetória, tecnologias e projetos.
-
-<sub>HTML · CSS · JAVASCRIPT · TAILWIND CSS</sub>
-
-[↗ OPEN PROJECT](https://github.com/kkuy0z/portfolio)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-[＋　BROWSE ALL REPOSITORIES](https://github.com/kkuy0z?tab=repositories)
-
-</div>
-
----
-
-<div align="center">
-<sub>04　/　ACTIVITY MONITOR</sub>
-<h2>STATISTICS</h2>
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kkuy0z&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=ffffff&ring_color=ffffff" alt="Eloise's GitHub statistics" width="49%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kkuy0z&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" alt="Most used languages" width="41%">
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kkuy0z&hide_border=true&background=0d1117&stroke=30363d&ring=e6edf3&fire=ffffff&currStreakNum=ffffff&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e" alt="GitHub contribution streak" width="70%">
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kkuy0z&bg_color=0d1117&color=e6edf3&line=c9d1d9&point=ffffff&area=true&area_color=30363d&hide_border=true" alt="GitHub contribution graph" width="100%">
-
-<sub>LIVE PROFILE DATA　／　PUBLIC GITHUB ACTIVITY</sub>
+<sub>ESTATÍSTICAS GERADAS POR SERVIÇOS EXTERNOS　/　PODEM LEVAR ALGUNS INSTANTES PARA CARREGAR</sub>
 
 </div>
 
@@ -221,12 +179,15 @@ Website pessoal para apresentar minha trajetória, tecnologias e projetos.
 
 <div align="center">
 
-<sub>05　/　OPEN CHANNEL</sub>
-<h2>FIND ME ONLINE</h2>
+<sub>06　/　LINHA DO TEMPO</sub>
 
-<a href="https://github.com/kkuy0z"><img src="https://img.shields.io/badge/GITHUB-161b22?style=for-the-badge&logo=github&logoColor=e6edf3" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/eloise-arruda-borges"><img src="https://img.shields.io/badge/LINKEDIN-161b22?style=for-the-badge&logo=linkedin&logoColor=e6edf3" alt="LinkedIn"></a>
-<a href="mailto:eloisearrudaborges@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161b22?style=for-the-badge&logo=gmail&logoColor=e6edf3" alt="Email"></a>
+## Activity Graph
+
+<sub>CONTRIBUIÇÕES PÚBLICAS AO LONGO DO TEMPO</sub>
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kkuy0z&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&area_color=30363d&hide_border=true&custom_title=Atividade%20no%20GitHub" alt="Gráfico de atividade no GitHub" width="100%">
 
 <br><br>
 
@@ -238,6 +199,6 @@ Website pessoal para apresentar minha trajetória, tecnologias e projetos.
 
 <br>
 
-<sub>END OF TRANSMISSION　／　BLACK · WHITE · CHROME</sub>
+<sub>FIM DO ARQUIVO　/　PRETO · BRANCO · CROMO</sub>
 
 </div>
