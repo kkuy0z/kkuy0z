@@ -122,47 +122,28 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 
 ---
 
-<div align="left">
+<div align="center">
 
 <sub>04　/　FERRAMENTAS E TECNOLOGIAS</sub>
 
 ## Tech Stack
 
-<sub></sub>
-
-<br><br>
-
-**Front-end**
+<br>
 
 <img src="https://img.shields.io/badge/HTML5-171717?style=for-the-badge&logo=html5&logoColor=ffffff" alt="HTML5">
 <img src="https://img.shields.io/static/v1?label=CSS3&message=%E2%80%8B&color=171717&labelColor=171717&style=for-the-badge&logo=css3&logoColor=ffffff" alt="CSS3">
 <img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=ffffff" alt="JavaScript">
 <img src="https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=ffffff" alt="React">
 <img src="https://img.shields.io/badge/Tailwind_CSS-171717?style=for-the-badge&logo=tailwindcss&logoColor=ffffff" alt="Tailwind CSS">
-
-<br><br>
-
-**Back-end e integração**
-
 <img src="https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=nodedotjs&logoColor=ffffff" alt="Node.js">
 <img src="https://img.shields.io/badge/Express-171717?style=for-the-badge&logo=express&logoColor=ffffff" alt="Express">
 <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=ffffff" alt="Python">
 <img src="https://img.shields.io/badge/REST_API-171717?style=for-the-badge&logo=fastapi&logoColor=ffffff" alt="REST API">
 <img src="https://img.shields.io/badge/WebSocket-171717?style=for-the-badge" alt="WebSocket">
-
-<br><br>
-
-**Dados e mensageria**
-
 <img src="https://img.shields.io/badge/MySQL-171717?style=for-the-badge&logo=mysql&logoColor=ffffff" alt="MySQL">
 <img src="https://img.shields.io/static/v1?label=SQL&message=%E2%80%8B&color=171717&labelColor=171717&style=for-the-badge" alt="SQL">
 <img src="https://img.shields.io/badge/JSON-171717?style=for-the-badge&logo=json&logoColor=ffffff" alt="JSON">
 <img src="https://img.shields.io/badge/RabbitMQ-171717?style=for-the-badge&logo=rabbitmq&logoColor=ffffff" alt="RabbitMQ">
-
-<br><br>
-
-**Ferramentas e ecossistema**
-
 <img src="https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=ffffff" alt="Git">
 <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub">
 <img src="https://img.shields.io/badge/Chart.js-171717?style=for-the-badge&logo=chartdotjs&logoColor=ffffff" alt="Chart.js">
