@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="./banner.png" alt="Banner de Eloise A. Borges — Desenvolvedora Full Stack" width="100%">
+<img src="./banner-new.jpg" alt="Banner de Eloise A. Borges — Desenvolvedora Full Stack" width="100%">
 
 <br>
 
