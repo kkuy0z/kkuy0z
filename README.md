@@ -152,7 +152,6 @@ Se quiser conhecer meus projetos, trocar ideias sobre tecnologia ou conversar so
 <img src="https://img.shields.io/badge/Render-171717?style=for-the-badge&logo=render&logoColor=ffffff" alt="Render">
 
 </div>
----
 
 <div align="left">
 
