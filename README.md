@@ -188,6 +188,8 @@ Contato direto para propostas e oportunidades.
 
 </div>
 
+---
+
 <div align="left">
 
 <sub>05　/　DADOS DO PERFIL</sub>
